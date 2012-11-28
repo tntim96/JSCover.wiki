@@ -1,4 +1,4 @@
-Welcome to JSCover
+Welcome to [JSCover](http://tntim96.github.com/JSCover/)
 
 # Why JSCover
 At least on GitHub, [which is the most active open source repository](http://en.wikipedia.org/wiki/GitHub#cite_note-blackduck-3), [JavaScript is clearly the top programming languge](https://github.com/languages). It seems the tool-set and popularity of JavaScript is growing and JSCover fills a gap left by JSCoverage.
