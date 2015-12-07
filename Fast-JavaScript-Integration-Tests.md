@@ -1,6 +1,9 @@
 # Fast JavaScript Integration Tests
-This is a topic I haven't seen covered elsewhere, so have decided to write a quick piece on how this technique is useful
-as part of a web-application development process. I'm interested in any feed-back to improve this article.
+## Definition
+This article defines a JavaScript integration test as a test that integrates with the generated DOM and JSON of an application. It is quick because the tests can be run on the file-system (or a simple web-server). AJAX calls are mocked and are not tested end-to-end, however the mock data is generated and allows valid assertions to be made.
+
+## Introduction
+This is a topic I haven't seen covered elsewhere, so have decided to write a quick piece on how this technique is useful as part of a web-application development process. I'm interested in any feed-back to improve this article.
 
 The strategy is to use:
 
