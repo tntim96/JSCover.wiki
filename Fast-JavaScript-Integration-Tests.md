@@ -1,4 +1,4 @@
-# Fast JavaScript Integration Tests on the File-System
+# Fast JavaScript Integration Tests
 This is a topic I haven't seen covered elsewhere, so have decided to write a quick piece on how this technique is useful
 as part of a web-application development process. I'm interested in any feed-back to improve this article.
 
